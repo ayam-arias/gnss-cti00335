@@ -20,3 +20,9 @@ Página autocontenida (un solo `index.html`, funciona sin internet y en el celul
 **Docente:** Ian Arias Carrasco · [iarias4@santotomas.cl](mailto:iarias4@santotomas.cl) · [LinkedIn](https://www.linkedin.com/in/ian-arias/) · [GitHub](https://github.com/ayam-arias)
 
 Fuentes de datos: NAVCEN, IAC, European GNSS Service Centre, CSNO, IGM (SIRGAS-Chile), EPSG Dataset, MOP, CNR. Contornos: Natural Earth (dominio público). Imágenes satelitales: NASA Blue Marble (dominio público).
+
+## Cómo citar
+
+Arias-Carrasco, I. (2026). *GNSS, datum y proyecciones: explóralo tú* [Software]. GitHub. https://github.com/ayam-arias/gnss-cti00335
+
+GitHub también entrega la cita en APA y BibTeX con el botón "Cite this repository".

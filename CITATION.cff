@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo con estos datos."
+type: software
+title: "GNSS, datum y proyecciones: explóralo tú"
+date-released: "2026-10-30"
+abstract: "Material docente interactivo sobre constelaciones GNSS, datum, husos UTM, factor de escala y alturas en Chile."
+authors:
+  - given-names: "Ian"
+    family-names: "Arias-Carrasco"
+    orcid: "https://orcid.org/0009-0000-6518-7572"
+    affiliation: "Instituto Profesional Santo Tomás"
+repository-code: "https://github.com/ayam-arias/gnss-cti00335"
+url: "https://ayam-arias.github.io/gnss-cti00335/"
+keywords:
+  - "GNSS"
+  - "datum"
+  - "UTM"
+  - "SIRGAS-Chile"
+  - "educación"
